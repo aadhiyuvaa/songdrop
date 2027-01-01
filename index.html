@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>SongDrop</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<nav><h1>SongDrop</h1><div id="nav"></div></nav>
+<main><h2 id="title"></h2><div id="tools"></div><div id="view"></div></main>
+<div id="yt" hidden><button data-a="closeyt">Close video</button><div id="frame"></div></div>
+<footer>
+<div class="now"><div class="art">♪</div><b id="now">Nothing playing</b></div>
+<div><button data-a="prev">Prev</button><button data-a="toggle" id="toggle" class="pri">Play</button><button data-a="next">Next</button><button data-a="shuffle" id="shuffle">Shuffle</button><button data-a="repeat" id="repeat">Repeat off</button></div>
+<div class="seek"><span id="cur">0:00</span><input id="seek" type="range" min="0" max="100" value="0" aria-label="Seek"><span id="dur">0:00</span><input id="vol" type="range" min="0" max="1" step=".05" value="1" aria-label="Volume"></div>
+</footer><div id="toast" role="status"></div><audio id="audio"></audio>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="app.js"></script></body></html>
